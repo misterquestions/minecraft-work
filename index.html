@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fernando Lopez · Senior Software Engineer</title>
+<meta name="description" content="Fernando Lopez, senior software engineer in Mexico. I build web applications, cloud services and game systems with AI agents as part of my development process.">
+<link rel="canonical" href="https://misterquestions.github.io/minecraft-work/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://misterquestions.github.io/minecraft-work/">
+<meta property="og:title" content="Fernando Lopez · Senior Software Engineer">
+<meta property="og:description" content="Explore the systems I built for a live Minecraft event and the platform I designed to coordinate data deletion across microservices.">
+<meta property="og:image" content="https://misterquestions.github.io/minecraft-work/media/fingerprint/pulse.png">
+<meta property="og:image:alt" content="Cyan and pink contours follow village rooftops in Fingerprint World.">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0d1016">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff7649' d='M0 0H40V10H10V15H30V25H10V40H0Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head>
+<body id="top">
+<header class="wrap"><a class="brand" href="#top" aria-label="Fernando Lopez, home"><svg aria-hidden="true" width="38" height="35" viewBox="0 0 39 36"><path fill="#ff7c4b" d="M1 0h31l6 6H9v7h16v7H9v15H1z"/><path fill="currentColor" d="M14 24h7v5h17v6H14z"/></svg>misterquestions</a>
+<nav><a href="#work">Projects</a><a href="#experience">Experience</a><a class="external" href="https://github.com/misterquestions">GitHub <span>↗</span></a></nav></header>
+<main>
+<section id="intro" class="wrap">
+<div class="intro-text">
+<div class="eyebrow"><i></i> Senior Software Engineer</div>
+<h1>Fernando <br>Lopez<span class="dot">.</span></h1>
+<p class="lead">I design and ship web apps, cloud services and game systems. I use AI agents to prototype features and test changes.</p>
+<div class="actions"><a class="primary" href="#work">Explore projects <span>↓</span></a><a class="textlink" href="https://www.linkedin.com/in/fernando-lopez-304449247/">LinkedIn <span>↗</span></a></div>
+</div>
+<div class="world">
+<div class="sky"><div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div></div>
+<canvas id="scene" width="1368" height="1152" tabindex="0" aria-label="Interactive voxel diorama of a cabin on a floating forest island. Drag or use the arrow keys to rotate."></canvas>
+<div class="scene-tools"><span class="hint"><svg width="21" height="16" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 3C-2 4-2 12 10 12M16 3C25 5 25 11 14 12M16 8l-4 4 4 3"/></svg>Drag to rotate</span>
+<button id="turnLeft" aria-label="Rotate island left" title="Rotate left">←</button><button id="turnRight" aria-label="Rotate island right" title="Rotate right">→</button><button id="night" aria-label="Night lighting" aria-pressed="false" title="Switch to night"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.65" fill="none"><path d="M20 14A8.6 8.6 0 0 1 10 4a8.3 8.3 0 1 0 10 10Z"/></svg></button>
+</div></div>
+</section>
+<section id="work" class="wrap group">
+<div class="section-head"><h2>Selected work<span>.</span></h2><span class="mono">Minecraft &nbsp;/&nbsp; 2025–2026</span></div>
+<div class="grid">
+<article id="muertes">
+<div class="media portfolio-shots gallery" role="group" aria-label="Dedsafío Muertes captures"><button class="zoom" type="button" aria-label="Enlarge Dedsafío Muertes capture"><img loading="lazy" decoding="async" alt="Dedsafío Muertes · Death catalog with a pinned objective." src="media/muertes/catalog.png"><img loading="lazy" decoding="async" hidden alt="Dedsafío Muertes · Player list with test data." src="media/muertes/players.png"><img loading="lazy" decoding="async" hidden alt="Dedsafío Muertes · Three objectives pinned to the HUD." src="media/muertes/hud.png"></button><div class="controls"><button type="button" aria-pressed="true">Catalog</button><button type="button" aria-pressed="false">Player list</button><button type="button" aria-pressed="false">HUD</button></div></div>
+<div class="project-details">
+<div class="caption">Used in production · Live event <span>01 / 03</span></div>
+<h3>Dedsafío Muertes</h3><div class="tools">Java &nbsp;·&nbsp; Fabric &nbsp;·&nbsp; Paper</div>
+<p>I built the animated UI library, challenge tracker and live player list for Dedsafío Muertes. A shared Java protocol connected the Fabric client to a Paper plugin so players could track their standing throughout the event.</p>
+<div class="links has-lab"><button class="open-lab" type="button" data-open="muertes-lab" aria-haspopup="dialog" aria-controls="muertes-lab">Explore the event UI →</button><a href="https://github.com/misterquestions/dedsafio-muertes-logros">Repository ↗</a><a href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/playerlist-core/src/main/java/dev/misterquestions/muertes/playerlist/PlayerlistProtocol.java">Sync protocol ↗</a></div>
+</div>
+</article>
+<article>
+<div class="media portfolio-shots " role="group" aria-label="Frontier Engine captures"><button class="zoom" type="button" aria-label="Enlarge Frontier Engine capture"><img loading="lazy" decoding="async" alt="Frontier · Questionable Studio splash rendered by the Los Panas startup resource in Minecraft 26.3." src="media/frontier/splash.png"><img loading="lazy" decoding="async" hidden alt="Frontier · The Luau view switches to a loading label while Minecraft finishes startup." src="media/frontier/loading.png"><img loading="lazy" decoding="async" hidden alt="Frontier · First frame of the native Minecraft title panorama after the scripted view unmounts." src="media/frontier/handoff.png"></button><div class="controls"><button type="button" aria-pressed="true">Splash</button><button type="button" aria-pressed="false">Loading</button><button type="button" aria-pressed="false">Handoff</button></div></div><div class="caption">Scripted startup <span>02 / 03</span></div>
+<h3>Frontier Engine</h3><div class="tools">Java &nbsp;·&nbsp; Fabric &nbsp;·&nbsp; Luau</div>
+<p>A Luau script draws the splash while Minecraft loads. Step through 69 captured frames, try different workloads with the 4 ms scheduler and follow the script transfer from server to client.</p>
+<div class="links has-lab"><button class="open-lab" type="button" data-open="frontier-lab" aria-haspopup="dialog" aria-controls="frontier-lab">Experience Frontier →</button><a href="https://github.com/misterquestions/frontier-minecraft">Repository ↗</a><a href="https://github.com/misterquestions/frontier-minecraft/blob/main/packages/scripting-client/src/main/java/network/questionable/frontier/scripting/loading/FrameBudgetExecutor.java">Frame scheduler ↗</a></div>
+</article>
+<article>
+<div class="media portfolio-shots " role="group" aria-label="Fingerprint World captures"><button class="zoom" type="button" aria-label="Enlarge Fingerprint World capture"><img loading="lazy" decoding="async" alt="Fingerprint World · A cyan and pink wave crosses the village rooftops." src="media/fingerprint/pulse.png"><img loading="lazy" decoding="async" hidden alt="Fingerprint World · The same viewpoint with the terrain effect disabled." src="media/fingerprint/off.png"><img loading="lazy" decoding="async" hidden alt="Fingerprint World · The same view before the wave. The contours follow terrain and roofs." src="media/fingerprint/contours.png"></button><div class="controls"><button type="button" aria-pressed="true">Pulse</button><button type="button" aria-pressed="false">Shader off</button><button type="button" aria-pressed="false">Contours</button></div></div><div class="caption">In game · Java 1.21.11 <span>03 / 03</span></div>
+<h3>Fingerprint World</h3><div class="tools">GLSL &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; Mixins</div>
+<p>I used terrain depth to wrap blue contours around hills, trees and rooftops. A pulse travels ten blocks per second from the player, lighting up the landscape in cyan and pink.</p>
+<div class="links has-lab"><button class="open-lab" type="button" data-open="finger-lab" aria-haspopup="dialog" aria-controls="finger-lab">Watch 17s demo →</button><button type="button" class="compare-cta" aria-haspopup="dialog" aria-controls="finger-lab" id="compare-cta">Compare views</button><a href="https://github.com/misterquestions/fingerprint-world-public">Repository ↗</a><a href="https://github.com/misterquestions/fingerprint-world-public/blob/4ab9a276af5ca145bf9fc99f54b3911aa9b00061/src/main/resources/assets/lospanas/shaders/post/curvy_world.fsh">Shader source ↗</a></div>
+</article>
+</div></section>
+<section id="experience" class="wrap group">
+<div class="section-head"><h2>Experience<span>.</span></h2><a href="https://www.linkedin.com/in/fernando-lopez-304449247/" class="textlink">Full history ↗</a></div>
+<div class="jobs">
+<div><h3>LexisNexis</h3><p>I led the design and implementation of group-based access controls across an enterprise contract management platform, spanning Node.js and React. I ensured consistent data visibility across existing features while accounting for organization-specific configurations, feature flags and module dependencies.</p></div>
+<div class="platform" id="helix">
+<h3>Helix</h3>
+<p><strong>I architected and built a DSR deletion platform in Go on AWS Fargate</strong>, coordinating deletions across microservices through an ID mapping API I co-developed.</p>
+</div>
+<div><h3>Realtor.com</h3><p>I built the analytics behind a listing performance dashboard that enabled real estate agents to distinguish paid advertising from organic engagement across web, iOS and Android. Using Python, dbt and Airflow, we aggregated millions of events in Snowflake and delivered actionable insights through MySQL and a NestJS API.</p></div>
+<div><h3>ivoy</h3><p>I helped migrate a Java monolith to Node.js microservices using Kafka for data replication. I also co-designed and owned the core route-planning service, responsible for package validation, route optimization through an external API and courier assignment preparation.</p></div>
+</div></section>
+</main>
+<footer class="wrap"><div><strong>Fernando Lopez</strong><span>Mexico · Software engineering</span></div><a class="textlink" href="https://www.linkedin.com/in/fernando-lopez-304449247/">Connect on LinkedIn ↗</a><a href="#top" class="up" aria-label="Back to top">↑</a></footer>
+<dialog id="lightbox"><button id="close" aria-label="Close image">×</button><img alt="" id="full"><div class="image-controls"><p id="image-caption" aria-live="polite"></p><span id="position"></span><button id="prior" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button></div></dialog>
+<dialog id="muertes-lab" class="lab" aria-labelledby="muertes-title">
+<div class="labbody">
+  <div class="labhead">
+    <div><div class="overline">Live event &nbsp; / &nbsp; 01</div><h2 id="muertes-title">Dedsafío Muertes<span>.</span></h2></div>
+    <button class="exit" aria-label="Close Muertes case study" autofocus>×</button>
+  </div>
+  <div class="switches" role="group" aria-label="Muertes systems">
+    <button data-chapter="widgets" aria-pressed="true">UI library</button>
+    <button data-chapter="tracker" aria-pressed="false">Tracker</button>
+    <button data-chapter="roster" aria-pressed="false">Player list</button>
+    <button data-chapter="delivery" aria-pressed="false">Data sync</button>
+  </div>
+  <div id="widgets" class="chapter">
+    <div class="event-demo">
+      <div class="event-screen">
+        <img loading="lazy" src="media/muertes/easy.png" alt="Easy challenges grouped by creatures, blocks and environment">
+        <img loading="lazy" hidden src="media/muertes/medium.png" alt="The catalog with medium difficulty selected">
+        <img loading="lazy" hidden src="media/muertes/hard.png" alt="The filtered set of hard challenges">
+        <img loading="lazy" hidden src="media/muertes/very-hard.png" alt="The catalog with the highest difficulty selected">
+      </div>
+      <div class="marks" role="group" aria-label="Choose a difficulty">
+        <button aria-pressed="true">Easy</button><button aria-pressed="false">Medium</button><button aria-pressed="false">Hard</button><button aria-pressed="false">Very hard</button>
+      </div>
+    </div>
+    <div class="copy"><span class="tagline">Shared widgets · Fabric</span>
+      <h3>Keeping clicks aligned with motion</h3>
+      <p>I built a Java UI library with themed buttons, tabs, dropdowns, scroll panes and text fields. The catalog uses its tab controls alongside Minecraft’s keyboard focus and narration.</p>
+      <p>Switching difficulty slides the new content up six pixels over 180 ms. I used the same offset to draw each badge and detect clicks, so players could select a moving target accurately.</p>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/tree/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/common-ui/src/main/java/dev/misterquestions/muertes/common/widget">Widget library ↗</a>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/advancements-ui/src/main/java/dev/misterquestions/muertes/catalog/ui/CatalogMenuController.java">Catalog controls ↗</a>
+    </div>
+  </div>
+  <div id="tracker" class="chapter" hidden>
+    <div class="event-demo">
+      <div class="event-screen">
+        <img loading="lazy" src="media/muertes/search.png" alt="Searching for Enderman narrows the catalog to one match">
+        <img loading="lazy" hidden src="media/muertes/catalog.png" alt="The pinned Enderman death and its description">
+        <img loading="lazy" hidden src="media/muertes/hud.png" alt="The HUD tracks Enderman, Charged Creeper and Fall objectives">
+      </div>
+      <div class="marks" role="group" aria-label="Follow an objective from search to HUD">
+        <button aria-pressed="true">Search</button><button aria-pressed="false">Pin</button><button aria-pressed="false">Track on HUD</button>
+      </div>
+    </div>
+    <div class="copy"><span class="tagline">Challenge tracker</span>
+      <h3>Keeping goals in view</h3>
+      <p>Players could search for a way to die, right-click to pin it and track up to five goals without reopening the catalog. Search handles Spanish accents and ignores capitalization.</p>
+      <p>A server refresh could briefly remove a whole category. I gave missing objectives 40 client ticks to reappear so a refresh wouldn’t wipe the player’s pins. Confirmed completions clear immediately.</p>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/advancements-ui/src/main/java/dev/misterquestions/muertes/pin/PinnedObjectives.java">Pin management ↗</a>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/advancements-ui/src/main/java/dev/misterquestions/muertes/pin/progress/AdvancementUpdateHandler.java">Progress updates ↗</a>
+    </div>
+  </div>
+  <div id="roster" class="chapter" hidden>
+    <div class="event-demo">
+      <div class="event-screen">
+        <img loading="lazy" src="media/muertes/players.png" alt="Example event standings with the first players sorted by position">
+        <img loading="lazy" hidden src="media/muertes/my-row.png" alt="The local player’s row highlighted at position 87">
+        <img loading="lazy" hidden src="media/muertes/compact.png" alt="Compact player list with horizontal and vertical scrollbars">
+      </div>
+      <div class="marks" role="group" aria-label="Player list views">
+        <button aria-pressed="true">Standings</button><button aria-pressed="false">View my row</button><button aria-pressed="false">Compact</button>
+      </div>
+    </div>
+    <div class="copy"><span class="tagline">Player list · 100-row example</span>
+      <h3>Finding yourself in the standings</h3>
+      <p>I built a sortable player list for the event. Holding Tab opened the standings. A right-click activated the cursor so players could sort by points or position and scroll through the roster.</p>
+      <p>Try <strong>View my row</strong> to jump from the leaders to position 87. The shortcut finds the player by UUID in the current sort order. On narrow screens, players can scroll sideways to reach more columns.</p>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/playerlist-ui/src/main/java/dev/misterquestions/muertes/playerlist/client/table/PlayerlistTable.java">Sorting and focus ↗</a>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/playerlist-ui/src/main/java/dev/misterquestions/muertes/playerlist/client/ui/PlayerlistController.java">Input handling ↗</a>
+    </div>
+  </div>
+  <div id="delivery" class="chapter" hidden>
+    <div class="sync-example">
+      <div class="datatitle"><span>Roster update</span><b>100-row example</b></div>
+      <div class="sync-node"><span>Paper plugin</span><strong>Filter rows for this viewer</strong></div>
+      <div class="sync-parts">
+        <div><strong>64 rows</strong><span>Part 1</span></div>
+        <div><strong>36 rows</strong><span>Part 2</span></div>
+      </div>
+      <div class="sync-node"><span>Shared Java protocol</span><strong>Match both parts by revision</strong></div>
+      <div class="sync-node sync-client"><span>Fabric client</span><strong>Refresh all 100 rows together</strong></div>
+    </div>
+    <div class="copy"><span class="tagline">Paper · Java · Fabric</span>
+      <h3>One update across two frameworks</h3>
+      <p>I built the Paper plugin and Fabric client around a shared Java protocol. Event plugins could register their own columns. The server supplied the scores and filtered hidden players for each viewer.</p>
+      <p>Each message carries up to 64 rows. I tested what happens when the last 36 rows arrive first. The client kept the previous standings visible until all 100 were ready and ignored duplicate and older updates.</p>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/playerlist-server/src/main/java/dev/misterquestions/muertes/playerlist/server/PlayerlistPublisher.java">Server publisher ↗</a>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/playerlist-core/src/main/java/dev/misterquestions/muertes/playerlist/SnapshotReceiver.java">Client receiver ↗</a>
+      <a class="source" href="https://github.com/misterquestions/dedsafio-muertes-logros/blob/0f55bae06d9b23828e2b41f097a988a19f5e83b6/packages/playerlist-core/src/test/java/dev/misterquestions/muertes/playerlist/PlayerlistProtocolTest.java">Protocol tests ↗</a>
+    </div>
+  </div>
+</div>
+</dialog>
+<dialog id="frontier-lab" class="lab" aria-labelledby="frontier-title">
+<div class="labbody">
+<div class="labhead"><div><div class="overline">Engineering walkthrough &nbsp; / &nbsp; 02</div><h2 id="frontier-title">Frontier Engine<span>.</span></h2></div><button class="exit" aria-label="Close Frontier walkthrough" autofocus>×</button></div>
+<div class="switches" role="group" aria-label="Frontier chapters">
+<button data-chapter="frames" aria-pressed="true">Startup</button>
+<button data-chapter="budget" aria-pressed="false">Frame budget</button>
+<button data-chapter="sync" aria-pressed="false">Client sync</button></div>
+<div id="frames" class="chapter">
+<div class="preview-box">
+<div class="front-shot"><img id="sample" alt="Frame sampled from the Frontier startup test"></div>
+<div class="sliderrow"><label for="scrub">Sample <output id="count">26 / 69</output></label>
+<input aria-label="Startup sample" type="range" id="scrub" min="0" max="68" step="1" value="25"></div>
+<div class="marks" role="group" aria-label="Startup milestones"><button data-jump="0">Black</button><button data-jump="25">Splash</button><button data-jump="60">Loading</button><button data-jump="68">Handoff</button></div>
+</div>
+<div class="copy"><span class="tagline">Luau · Minecraft 26.3</span><h3>Before the player connects</h3>
+<p>A local Luau script replaces Minecraft’s startup screen while the game reloads its assets. It draws the studio logo from a sprite atlas, then fades to a loading label.</p>
+<p>The client checks the rendered frames to verify that the logo fades, the label stays centered and Minecraft takes over when loading finishes.</p>
+<a class="source" href="https://github.com/misterquestions/frontier-minecraft/blob/aa0c72ec9e248cc8cd867d9f161e998e0119ad59/packages/ui-client/src/main/java/network/questionable/frontier/ui/StartupOverlay.java">Startup overlay ↗</a></div>
+</div>
+<div hidden id="budget" class="chapter">
+<div class="preview-box queue">
+<div class="datatitle"><span>Queued work</span><b>8 ms total</b></div>
+<div class="marks" role="group" aria-label="Task distribution">
+<button data-scenario="0">Even</button><button data-scenario="1">Mixed</button><button data-scenario="2">Long task</button>
+</div>
+<div class="chart" id="schedule" aria-live="polite"></div>
+<div class="legend"><span>One block per task</span><span>4 ms target</span></div>
+<p class="trace" id="trace"></p></div>
+<div class="copy"><span class="tagline">Simulated workloads</span><h3>How a 4 ms budget can take 6 ms</h3>
+<p>The scheduler checks the clock after each task finishes. A task that starts just before the 4 ms target can run past it. The remaining tasks wait for the next frame.</p>
+<p>Each example queues 8 ms of work. Switch between them to see how task size changes the time available to draw the next frame.</p>
+<a class="source" href="https://github.com/misterquestions/frontier-minecraft/blob/aa0c72ec9e248cc8cd867d9f161e998e0119ad59/packages/scripting-client/src/main/java/network/questionable/frontier/scripting/loading/FrameBudgetExecutor.java">Frame executor ↗</a> <a class="source" href="https://github.com/misterquestions/frontier-minecraft/blob/aa0c72ec9e248cc8cd867d9f161e998e0119ad59/packages/scripting-client/src/main/java/network/questionable/frontier/scripting/loading/ResourceLoadScheduler.java">Reload scheduler ↗</a></div>
+</div>
+<div hidden id="sync" class="chapter">
+<div class="preview-box flow">
+<div class="datatitle"><span>Connection sequence</span><b>Fabric</b></div>
+<div class="flowline"><b>01</b><div><strong>Server → Client</strong><p>Send the script bundle in numbered chunks during configuration.</p></div></div>
+<div class="flowline"><b>02</b><div><strong>Client</strong><p>Reassemble a complete bundle, replace the previous session and start the scripts.</p></div></div>
+<div class="flowline"><b>03</b><div><strong>Client → Server</strong><p>Send the ready signal so the server can finish the configuration task.</p></div></div></div>
+<div class="copy"><span class="tagline">Session lifecycle</span><h3>Joining with scripts ready</h3>
+<p>The startup screen can run before a player connects. Scripts supplied by a server belong to that session and load when the player joins.</p>
+<p>The server waits for the client to confirm that its scripts have started. If the initial bundle cannot be loaded, the client leaves the connection.</p>
+<a class="source" href="https://github.com/misterquestions/frontier-minecraft/blob/aa0c72ec9e248cc8cd867d9f161e998e0119ad59/packages/scripting-client/src/main/java/network/questionable/frontier/scripting/ClientResourceSync.java">Client receiver ↗</a> <a class="source" href="https://github.com/misterquestions/frontier-minecraft/blob/aa0c72ec9e248cc8cd867d9f161e998e0119ad59/packages/scripting-server/src/main/java/network/questionable/frontier/scripting/ResourceSyncServer.java">Server task ↗</a>
+</div></div>
+</div></dialog>
+<dialog id="finger-lab" class="lab" aria-labelledby="finger-title"><div class="labbody">
+<div class="labhead"><div><div class="overline">Terrain rendering &nbsp; / &nbsp; 03</div><h2 id="finger-title">Fingerprint World<span>.</span></h2></div><button class="exit" aria-label="Close shader comparison" autofocus>×</button></div>
+<div class="switches" role="group" aria-label="Shader chapters"><button data-chapter="film" aria-pressed="true">Flight</button><button data-chapter="comparison" aria-pressed="false">Compare</button></div>
+<div id="film">
+<video id="flight" muted playsinline controls preload="none" aria-label="Flight over a Minecraft village as blue contours fade in, a pink pulse passes over the roofs and the shader fades out" src="media/fingerprint/flight.mp4"></video>
+<div class="film-timeline marks" role="group" aria-label="Jump to a stage"><button data-seek="0">0:00 &nbsp; Village</button><button data-seek="1">0:01 &nbsp; Fade in</button><button data-seek="3">0:03 &nbsp; Pulse</button><button data-seek="15">0:15 &nbsp; Fade out</button></div>
+<p class="film-note">Minecraft Java 1.21.11 · Recorded flyover · 30 fps · Silent</p>
+</div>
+<div id="comparison" hidden>
+<div id="splitscene" style="--split:44%">
+<img loading="lazy" id="lit" alt="A pulse casts cyan and pink light across the village">
+<img loading="lazy" id="quiet" alt="The same village with blue contours at rest">
+<div class="divider" aria-hidden="true"><span>↔</span></div>
+<input id="compare-range" type="range" value="44" min="0" max="100" aria-label="Drag to reveal more of the left capture">
+</div>
+<div class="compareline"><div class="marks" role="group" aria-label="Choose left capture"><button data-side="1" aria-pressed="false">Shader off</button><button data-side="2" aria-pressed="true">Contours</button></div>
+<span class="drag-info">Drag to compare</span><span class="pulse-label">Pulse</span></div>
+<p class="compare-note">In Minecraft, press <kbd>X</kbd> to fade the contours in or out and <kbd>Z</kbd> to send a wave.</p>
+</div>
+</div></dialog>
+
+
+<script src="gallery.js"></script>
+
+
+<script src="island.js"></script>
+
+<script src="projects.js"></script>
+</body></html>
